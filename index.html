@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="alternate" hreflang="en" href="./"><link rel="alternate" hreflang="zh-CN" href="zh.html"><link rel="alternate" hreflang="ja" href="ja.html"><meta name="theme-color" content="#08162d"><title>Winter Night Letters · Starlight Town</title><meta name="description" content="Explore a snowy town, collect winter memories, light the tree, launch fireworks and enjoy daily challenges."><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="world" aria-label="Explore the snowy village"></canvas>
+<div class="grain"></div>
+<div id="intro" class="intro"><div class="coverLanguage"><select class="langSelect" aria-label="Language" title="Language"><option value="en" selected>English</option><option value="zh-CN">简体中文</option><option value="ja">日本語</option></select></div>
+ <div class="cover"><div class="mark"><span>❄</span> S T A R L I G H T <span>❄</span></div><p class="date">2026 · 12 · 24 &nbsp; / &nbsp; 25</p><h1>Winter Night Letters<span>THE NIGHT OF BLUE ROSES</span></h1><p class="introText">A little town far away is waiting for its stars to shine.<br>Four winter memories lie hidden in the snow. Can you find them?</p><div class="recipient"><strong>WINTER FESTIVAL</strong>　·　Starlight Town</div><button id="start" class="primary">Enter the winter night</button><div class="startHint">Sound on · Fullscreen recommended<br>Move with WASD or arrow keys, interact with E. On mobile, tap or use the arrows.</div></div>
+ <div class="coverArt"><img src="xinglan.png" alt="Xinglan"><span>「 Come, light up the winter stars. 」</span></div>
+ <footer>A winter adventure for every traveler</footer>
+</div>
+<div id="hud" hidden>
+ <header><div class="brand"><span class="sigil">✿</span><div>Winter Night Letters<small>Starlight Town · Christmas Eve</small></div></div><div class="tools"><select class="langSelect" aria-label="Language" title="Language"><option value="en" selected>English</option><option value="zh-CN">简体中文</option><option value="ja">日本語</option></select><button id="music" title="Music" aria-label="Toggle music">♫</button><button id="mapBtn" title="Map">Map</button><button id="albumBtn" title="Album">Album <b id="albumCount">0</b></button><button id="fireworkBtn" title="Fireworks festival" hidden>Fireworks</button><button id="townBtn" title="Playground">Playground <b id="townDust">0</b>✦</button><button id="viewBtn" title="Change view" aria-label="Change view">View</button><button id="full" title="Fullscreen" aria-label="Fullscreen">⛶</button></div></header>
+ <section class="quest"><div class="eyebrow">Story quest　/　<span id="stage">Act I</span></div><h2 id="questTitle">Light the Christmas tree</h2><div class="tokens" id="tokens"></div><p id="questHint">Follow the blue lanterns and find four winter memories.</p><div class="progress"><i id="bar"></i></div><span id="progressLabel">0 / 4</span></section>
+ <div id="minimap" class="mini"><canvas id="mini" width="180" height="125" aria-label="Minimap"></canvas><span>Tap for directions</span></div>
+ <div id="townRoute" class="townRoute" hidden><div><small>Midnight Lantern Run　<span id="routeProgress"></span></small><b id="routeName"></b></div><span id="routeTime"></span><button id="routeGo" aria-label="Go to next lantern">Guide</button><button id="routeCancel" aria-label="Cancel lantern run">×</button></div><button id="townDailyBtn" class="townDaily" title="Playground and daily quests">✦ Playground <b id="townDay">0/3</b></button><div id="near" class="near" hidden><button id="interact" class="primary"><span class="key">E</span><span id="nearName">Interact</span></button></div>
+ <div id="toast" class="toast" role="status"></div>
+ <div class="movement"><div class="movegrid"><button data-key="up" aria-label="Up">▲</button><button data-key="left" aria-label="Left">◀</button><button data-key="down" aria-label="Down">▼</button><button data-key="right" aria-label="Right">▶</button></div><div class="movehelp">WASD / arrow keys · E Interact<br>Tap the ground to move</div></div>
+ <div class="footHint">❄　Every lantern is waiting for you</div>
+</div>
+<div id="shade" class="shade" hidden><section id="dialog" class="dialog" role="dialog" aria-modal="true"><button id="dialogClose" class="close" aria-label="Close">×</button><div id="dialogContent"></div></section></div>
+<div id="cinema" class="cinema" hidden><div id="cinemaText"></div></div>
+<div id="flash"></div><script src="game.en.js"></script><script type="module" src="world3d.en.js"></script><script src="fallback.en.js" defer></script><script src="celebration.en.js" defer></script><script src="freeplay.en.js" defer></script>
+<script src="locale-switch.js" defer></script></body></html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ja">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="alternate" hreflang="en" href="./"><link rel="alternate" hreflang="zh-CN" href="zh.html"><link rel="alternate" hreflang="ja" href="ja.html"><meta name="theme-color" content="#08162d"><title>冬夜の手紙・星の海の町</title><meta name="description" content="雪の町を探索し、冬の思い出を集め、ツリーと花火を灯し、日替わりの遊びを楽しもう。"><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="world" aria-label="雪の村を自由に探索"></canvas>
+<div class="grain"></div>
+<div id="intro" class="intro"><div class="coverLanguage"><select class="langSelect" aria-label="言語" title="言語"><option value="en">English</option><option value="zh-CN">简体中文</option><option value="ja" selected>日本語</option></select></div>
+ <div class="cover"><div class="mark"><span>❄</span> 星 の 海 の 町 <span>❄</span></div><p class="date">2026 · 12 · 24 &nbsp; / &nbsp; 25</p><h1>冬夜の手紙<span>青薔薇の夜</span></h1><p class="introText">遠くの小さな町で、今夜の星がまだ灯るのを待っている。<br>雪の中に隠された四つの冬の思い出を見つけよう。</p><div class="recipient"><strong>冬の祭典</strong>　·　星の海の町</div><button id="start" class="primary">冬の夜へ</button><div class="startHint">音声オン・全画面推奨<br>WASD・矢印キーで移動、Eで調べる。スマホはタップか矢印で操作。</div></div>
+ <div class="coverArt"><img src="xinglan.png" alt="星澜"><span>「 さあ、この冬の星を灯そう。 」</span></div>
+ <footer>すべての旅人に贈る冬の冒険</footer>
+</div>
+<div id="hud" hidden>
+ <header><div class="brand"><span class="sigil">✿</span><div>冬夜の手紙<small>星の海の町・クリスマスイブ</small></div></div><div class="tools"><select class="langSelect" aria-label="言語" title="言語"><option value="en">English</option><option value="zh-CN">简体中文</option><option value="ja" selected>日本語</option></select><button id="music" title="音楽" aria-label="音楽切替">♫</button><button id="mapBtn" title="地図">地図</button><button id="albumBtn" title="アルバム">アルバム <b id="albumCount">0</b></button><button id="fireworkBtn" title="花火祭" hidden>花火</button><button id="townBtn" title="遊び場">遊び場 <b id="townDust">0</b>✦</button><button id="viewBtn" title="視点切替" aria-label="視点切替">視点</button><button id="full" title="全画面" aria-label="全画面">⛶</button></div></header>
+ <section class="quest"><div class="eyebrow">メインクエスト　/　<span id="stage">第一幕</span></div><h2 id="questTitle">クリスマスツリーを灯そう</h2><div class="tokens" id="tokens"></div><p id="questHint">青い街灯をたどって四つの冬の思い出を探そう。</p><div class="progress"><i id="bar"></i></div><span id="progressLabel">0 / 4</span></section>
+ <div id="minimap" class="mini"><canvas id="mini" width="180" height="125" aria-label="ミニマップ"></canvas><span>タップして道案内</span></div>
+ <div id="townRoute" class="townRoute" hidden><div><small>真夜中の灯り巡り　<span id="routeProgress"></span></small><b id="routeName"></b></div><span id="routeTime"></span><button id="routeGo" aria-label="次の灯りへ向かう">案内</button><button id="routeCancel" aria-label="灯り巡りを中止">×</button></div><button id="townDailyBtn" class="townDaily" title="遊び場と毎日クエスト">✦ 遊び場 <b id="townDay">0/3</b></button><div id="near" class="near" hidden><button id="interact" class="primary"><span class="key">E</span><span id="nearName">調べる</span></button></div>
+ <div id="toast" class="toast" role="status"></div>
+ <div class="movement"><div class="movegrid"><button data-key="up" aria-label="上">▲</button><button data-key="left" aria-label="左">◀</button><button data-key="down" aria-label="下">▼</button><button data-key="right" aria-label="右">▶</button></div><div class="movehelp">WASD / 矢印キー・Eで調べる<br>地面をタップして移動</div></div>
+ <div class="footHint">❄　雪の夜、灯りが君を待っている</div>
+</div>
+<div id="shade" class="shade" hidden><section id="dialog" class="dialog" role="dialog" aria-modal="true"><button id="dialogClose" class="close" aria-label="閉じる">×</button><div id="dialogContent"></div></section></div>
+<div id="cinema" class="cinema" hidden><div id="cinemaText"></div></div>
+<div id="flash"></div><script src="game.ja.js"></script><script type="module" src="world3d.ja.js"></script><script src="fallback.ja.js" defer></script><script src="celebration.ja.js" defer></script><script src="freeplay.ja.js" defer></script>
+<script src="locale-switch.js" defer></script></body></html>
